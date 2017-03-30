@@ -1,8 +1,8 @@
 Welcome to the tmux-adtty wiki!
 
-## Introduction image
+## Image library
 
-![introduction](./img/introduction.png)
+[introduction](./img/introduction.png)
 
 [.ai file](./img/introduction.ai)
 
